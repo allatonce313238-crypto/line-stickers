@@ -2,6 +2,8 @@
 
 Name: **Ert** everywhere (decided by the user; the earlier "Earth" spelling is not used). Status: NEW collection, not started. Notes for a fresh chat.
 
+> **Work in progress: see `ert/PLAN.md` (start there).**
+
 ## Where the character designs are
 
 Repo `allatonce313238-crypto/team-kpi-dashboard`, branch `claude/line-stickers-bg-dicut-302vim`, folder `line-stickers/`:
