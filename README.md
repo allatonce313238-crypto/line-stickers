@@ -11,6 +11,10 @@ Plan: ChatGPT makes one clean base image per emoji; the animation and APNG are b
 | [mangkorn/sheet1-identity.md](mangkorn/sheet1-identity.md) | Turnaround, expressions, palette, parts breakdown |
 | [mangkorn/sheet2-poses.md](mangkorn/sheet2-poses.md) | 12 key gestures and postures |
 
+## Nw (Namwan, the clumsy merchant cat): in progress
+
+Plan, master character prompt, sprite-sheet prompts and the 24-sticker list are in [nw/PLAN.md](nw/PLAN.md). Branch: `claude/nw-clumsy-merchant-cat`.
+
 ## How to use
 
 1. Generate Sheet 1 with the poster and dragon stickers attached.
