@@ -29,12 +29,15 @@
 5. Prompts say "Nw", never he/she: the user has not given pronouns.
 
 ## Still to confirm with the user
-- Hat or no hat (the key art may show a pointed tip behind the pack; the master says no hat).
-- Footwear (boots or bare paws).
-- Cauldron as a new prop (used in stickers 17 and sheet 4 pose 9).
-- Keep "no text in the art" and "no tears" from the other sets?
-- Sticker list approval (`stickers-plan.md`).
+- Sticker list approval (`stickers-plan.md`), including which hat, tear or text ideas to add.
+- Sticker background magenta #FF00FF (decision 4 above) and the Sheet 3 hat list (only the chef hat and bunny-ear hat came from the user).
 - Pronouns (default: avoid).
+
+## Decided by the user (2026-12-03)
+- **Hat:** normally NO hat, but Nw can wear one: the backpack holds many hats for different jobs (chef hat, bunny-ear hat, other occupation hats). Hat stickers are welcome.
+- **Feet:** bare paws, no boots.
+- **Cauldron:** allowed, but a minor prop, not the main theme.
+- **Text and tears:** NOT banned. The old rules existed only because ChatGPT adds too much of both. Default is none; when Claude thinks a sticker is better with a tear or a short text, Claude PROPOSES it to the user first. The user adds them by hand when not sure.
 
 ## Rules from the user (carried over from Ert and MawKorn, follow every time)
 1. **Claude NEVER edits the art itself**: no captions, recolours or cropping out parts. Every art change goes back to **ChatGPT**. Background removal + fitting with `tools/make_sticker.py` is allowed (packaging only).
@@ -48,10 +51,10 @@
 
 ### Review checklist (every image)
 1. **Face vs Sheet 1:** white face, orange head patch in the same place, big round amber-brown eyes with white shine, pink inner ears and nose, rosy cheeks with the tiny orange whisker streaks.
-2. **Outfit and pack:** olive scarf with gold clasp, cream tunic, brown belts, belt pouch; the pack has the same family of items (chests, scrolls, herbs, bottles in red/blue/green/amber/purple/pink, paw-print tag); no hat, wings or new accessories.
+2. **Outfit and pack:** olive scarf with gold clasp, cream tunic, brown belts, belt pouch; the pack has the same family of items (chests, scrolls, herbs, bottles in red/blue/green/amber/purple/pink, paw-print tag); no boots (bare paws), no wings or new accessories; a hat only if the sticker idea says so.
 3. **Style:** true pixel art with visible square pixels and one consistent pixel size, never smooth.
 4. **Pose and set fit:** matches the approved idea, reads at small size, clearly different from the other stickers.
-5. **Rules:** no text, no white border, no tears, no magenta on the character or effects, effects never white.
+5. **Rules:** no white border, no text or tears unless the approved idea includes them (then check they are small and correct, not excessive), no magenta on the character or effects, effects never white.
 6. **After cleanup:** check the transparent PNG on dark and white for holes and leftover key color.
 
 ## LINE sticker specs (from `tools/make_sticker.py` and the earlier sets)

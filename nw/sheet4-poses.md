@@ -18,7 +18,7 @@ Row 2:
 8. counting coins: holding a small stack of gold coins in one paw, tongue between the lips, eyes sparkling
 
 Row 3:
-9. stirring: stirring a small cauldron with a long spoon, bubbles rising [CONFIRM: cauldron is a new prop]
+9. stirring: stirring a small cauldron with a long spoon, bubbles rising (the cauldron is a minor prop)
 10. catching: diving to catch a falling bottle with both paws, ears flat, wide eyes
 11. sleeping: curled up asleep leaning against the backpack, Zzz as three small pixel Z shapes
 12. cheering: jumping with both paws up, big open smile, coins and sparkles around
@@ -26,4 +26,4 @@ Row 3:
 Background: flat neutral light gray (#D0D0D0). No text, no labels, no numbers, no speech bubbles. Do not repeat the same pose twice. Effects are yellow, orange, blue or red, never white.
 ```
 
-Review checklist: each pose is clearly a different action and reads at small size; the pack keeps the same contents in every pose; no hat or new accessories; the 12 poses are all different from the Sheet 1 standing pose.
+Review checklist: each pose is clearly a different action and reads at small size; the pack keeps the same contents in every pose; no hat (unless a pose says so) or new accessories; the 12 poses are all different from the Sheet 1 standing pose.

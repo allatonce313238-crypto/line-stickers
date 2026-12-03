@@ -16,7 +16,8 @@ RIGHT HALF: a neat grid of separate props, each drawn alone, roughly equal size:
 - herb sprig with white flowers
 - coin purse and a few round gold coins
 - the small brown belt pouch with gold clasp
-- a small bubbling cauldron [CONFIRM: new prop, not in the references; remove this line if the user does not want it]
+- a small bubbling cauldron (minor prop, drawn small like the others)
+- a row of six folded or standing hats for different jobs, each drawn alone: chef hat, bunny-ear hat, nurse cap, construction helmet, farmer straw hat, police cap [CONFIRM: only the chef hat and bunny-ear hat came from the user, the other four are Claude's proposal]
 
 All props use the same bold dark pixel outlines and limited flat colors. No white outlines.
 ```

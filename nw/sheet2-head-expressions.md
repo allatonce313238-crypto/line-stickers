@@ -15,7 +15,7 @@ BOTTOM TWO ROWS: ten head-and-shoulders expressions, front or 3/4 facing the vie
 3. laughing out loud, eyes squeezed shut in happy arcs, mouth wide
 4. surprised, huge round eyes, small round mouth, ears straight up
 5. sheepish and embarrassed, one sweat drop, awkward grin
-6. sad, ears drooping, trembling pout, NO tears
+6. sad, ears drooping, trembling pout, no tears in this sheet (a crying version may be proposed later as a separate sticker)
 7. angry, puffed cheeks, eyebrows down (cute, not scary, no fangs)
 8. sleepy, half-closed eyes, small yawn
 9. cheeky wink with one eye closed, tongue peeking out
@@ -24,4 +24,4 @@ BOTTOM TWO ROWS: ten head-and-shoulders expressions, front or 3/4 facing the vie
 Background: flat neutral light gray (#D0D0D0). Plain cells, no frames, no text, no labels, no numbers, no speech bubbles.
 ```
 
-Review checklist: every expression is clearly different from the others; eyes stay big, round and amber-brown (except where the expression says squeezed or closed); the same pink nose and cheek streaks everywhere; no tears; no extra accessories.
+Review checklist: every expression is clearly different from the others; eyes stay big, round and amber-brown (except where the expression says squeezed or closed); the same pink nose and cheek streaks everywhere; no tears; no extra accessories; no hat.
