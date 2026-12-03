@@ -2,13 +2,23 @@
 
 **New chat / new computer? Read this whole file first, then continue from "Next step".** Reply in Thai. Keep replies short.
 
-## Status (2026-12-03)
-- Branch `claude/nw-clumsy-merchant-cat` created from the finished Ert branch (so the other sets, references and tools are all here).
-- Character master prompt written: `MASTER-PROMPT.md`.
-- Four ChatGPT prompts for the character sprite sheets written (not generated yet): `sheet1-turnaround.md`, `sheet2-head-expressions.md`, `sheet3-pack-props.md`, `sheet4-poses.md`.
-- 24-sticker idea list written, waiting for the user's approval: `stickers-plan.md`.
-- Sticker common prompt block: `prompts/_common.md`.
-- NOTHING has been generated with ChatGPT yet.
+## Status (2026-12-03, handover to a new session)
+- Repo `allatonce313238-crypto/line-stickers`, branch `claude/nw-clumsy-merchant-cat` (created from the finished Ert branch; pushed; the other sets, references and tools are all here).
+- Done: character master prompt, four sprite-sheet prompts, the 24-sticker idea list, the common sticker block, reference images, user decisions on hat / feet / cauldron / text / tears.
+- NOT done: nothing has been generated with ChatGPT yet; the 24-sticker list is not approved; `tools/make_sticker.py` has no magenta key option yet.
+
+## Files (read in this order)
+1. `PLAN.md` (this file)
+2. `MASTER-PROMPT.md`: the character description block pasted at the start of every ChatGPT chat.
+3. `sheet1-turnaround.md` → `sheet2-head-expressions.md` → `sheet3-pack-props.md` → `sheet4-poses.md`: ChatGPT prompts, in this order.
+4. `stickers-plan.md`: the 24 sticker ideas + hat / tear / text proposals (pending approval).
+5. `prompts/_common.md`: block that ends every sticker prompt + processing notes.
+6. `references/`: banner, pixel crop, painted key art. Other characters: `ert/`, `mangkorn/`, `mx/`, `earth/` folders in this repo; Mx originals in `allatonce313238-crypto/team-kpi-dashboard`, branch `claude/line-stickers-bg-dicut-302vim`, folder `line-stickers/` (read-only).
+
+## How the user works (important)
+- Replies in Thai, short. Do not guess: if a request is unclear or information is missing, ask first; if unsure, say where. Do not invent facts, names or steps.
+- The user makes the images in ChatGPT and sends them to Claude; Claude reviews, saves raw files to `nw/incoming/`, processes only after approval, and tells which parts were checked and which could not be checked.
+- If the user sends an image or file, first describe what is really seen, then ask if still unsure what they want.
 
 ## The project
 - **Nw** (full name **Namwan**, spelled "Namwan" in the party banner), "the Clumsy Merchant": calico cat merchant and potion-maker with a gigantic backpack full of wares. 4th character of the Fluffy Party, after Mx, MawKorn and Ert.
@@ -61,6 +71,12 @@
 - Sets of 8/16/24/32/40 stickers; each sticker max 370×320 px, main image 240×240, tab image 96×74. Check the current LINE guideline page before submitting.
 
 ## Next step (Start here)
-1. User answers the "Still to confirm" list (short answers are enough).
-2. User opens a new ChatGPT chat, attaches the three reference images, pastes the master block + `sheet1-turnaround.md` prompt, and sends the result back; Claude reviews it and lists fixes (raw image saved to `nw/incoming/`).
-3. After Sheet 1 is approved: Sheets 2, 3, 4 (separate chats), then build `references/attach-nw.png`, then stickers in order from `stickers-plan.md`.
+1. Claude gives the user, in the chat as ONE code block, the full text to paste into ChatGPT for Sheet 1: the master block from `MASTER-PROMPT.md` + the task prompt from `sheet1-turnaround.md`, and names the three images to attach (`references/party-members-banner.png`, `nw-pixel-crop-x8.png`, `nw-key-art-painted.png`). Short answers from the user to "Still to confirm" can come at the same time.
+2. User generates Sheet 1 in a new ChatGPT chat and sends the image; Claude describes what it really sees, reviews it against the checklist, lists the fixes, saves the raw file to `nw/incoming/sheet1-turnaround-v1.png`, and does NOT process anything yet.
+3. After Sheet 1 is approved: save it as `references/sheet1-turnaround-final.png`, update the master block, then Sheets 2, 3, 4 (each in its own new chat, only the approved Sheet 1 attached; Sheet 4 with Sheet 1 only).
+4. Build `references/attach-nw.png` (Sheet 1 + Sheet 2 in one image, like `ert/references/attach-ert.png`).
+5. Get the sticker list approved, add the magenta key option to `tools/make_sticker.py` (test on one approved image), then make stickers in order, one prompt at a time.
+6. At the end: main image 240×240, tab 96×74 (user picks), `nw/line-upload/`, ZIP, one commit + push.
+
+## Message to paste to start the new session
+> อ่าน nw/PLAN.md บน branch claude/nw-clumsy-merchant-cat แล้วทำโปรเจกต์สติกเกอร์ Nw ต่อ ตอบภาษาไทย
