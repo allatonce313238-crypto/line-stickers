@@ -1,55 +1,47 @@
-# Nw sticker list (24 static stickers): PROPOSAL, waiting for the user's approval
+# Nw sticker list (24 static stickers): v2, waiting for the user's approval
 
-Rule: show these ideas to the user BEFORE sending anything to ChatGPT. Generate only what the user approved. Mix of framings on purpose: not every sticker is a full body of Nw, and some do not show Nw at all.
+Rule: show the list to the user BEFORE sending anything to ChatGPT. Generate only what the user approved.
+Rule (v2): every sticker must have a DIFFERENT pose and framing from all the others. If two prompts look alike when checked side by side, change the pose before generating.
 
-Groups: **B** = basic everyday (same role as Hello/OK/No in Mx, MawKorn, Ert), **C** = clumsy, **M** = merchant, **P** = potion-maker.
+Groups: **B** = basic everyday, **C** = clumsy, **M** = merchant, **P** = potion-maker.
+Mark: **NEW** = changed from v1 (to remove duplicates or add a missing pose).
 
-| # | Name | Meaning in chat | Idea | Framing | Group |
-|---|---|---|---|---|---|
-| 01 | Hello | hi | waves with one paw, pack wobbling, a bottle just about to slip | full body | B |
-| 02 | OK | ok / agreed | paw makes a circle (or thumbs up) holding a green-cross potion | full body | B |
-| 03 | No | no / refuse | arms crossed in an X over the chest, puffed cheeks, pack tilting | full body | B |
-| 04 | Thank you | thanks | polite little bow, offers a small potion as a gift | full body | B |
-| 05 | Sorry | sorry | paws together, ears down, sweat drop, a broken bottle at the feet | full body | B |
-| 06 | Love | love / like | hugs a heart-shaped red potion bottle, hearts of bubbles | close, upper body | B |
-| 07 | LOL | funny | rolling with laughter on the ground, pack tipped over, bottles rolling | full body | B |
-| 08 | Surprised | wow | wide eyes, tail puffed, scrolls and bottles flying up | full body | B |
-| 09 | Oops! | clumsy mistake | trips forward, bottles and scrolls fly everywhere | full body, dynamic | C |
-| 10 | Dropped it | dropped something | only both paws reaching for a falling bottle, ears flat | close-up crop (paws, bottle, half face) | C |
-| 11 | Heavy | so heavy / exhausted | buckling under the huge pack, tongue out, smile fading | full body | C |
-| 12 | Stuck in the pack | lost / hiding | only the legs and tail stick out of the giant backpack, a few bottles dangling | partial (no face) | C |
-| 13 | Welcome | come in / hello customer | spreads one paw to show the wares, big shop smile | full body | M |
-| 14 | Special offer | deal / bargain | holds up one gold coin with star-shaped sparkling eyes | upper body | M |
-| 15 | Counting coins | money | stack of gold coins, smug grin, tongue between the lips | upper body | M |
-| 16 | Sold out | all gone | empty backpack opened wide, paws up in celebration | full body | M |
-| 17 | Brewing | busy / working on it | stirs a bubbling cauldron, colored bubbles (minor prop) | full body | P |
-| 18 | Boom! | experiment failed | soot-black face and frizzy fur, small smoke puff, still smiling | upper body | P |
-| 19 | Taste test | suspicious / try it | sniffs a strange potion, one eye squinting | close, face and bottle | P |
-| 20 | Good night | sleep well | asleep leaning on the backpack, Zzz | full body | B |
-| 21 | Thinking | hmm / idea | paw on chin, a tiny light-bulb-shaped potion floats up | upper body | B |
-| 22 | Fighting! | cheer up | both paws up, jumping, coins and sparkles around | full body | B |
-| 23 | Shy | blushing | peeks from behind a big potion bottle, only half the face | partial (peek) | B |
-| 24 | Bye bye | goodbye | waves while walking away under the huge pack, looking back at the viewer | full body, 3/4 | B |
+| # | Name | Meaning in chat | Pose (what Nw does) | Framing | Group | Mark |
+|---|---|---|---|---|---|---|
+| 01 | Hello | hi | stands, one paw waving, pack wobbling | full body | B | |
+| 02 | OK | ok / agreed | paw makes a circle, holds a green-cross potion | full body | B | |
+| 03 | No | no / refuse | arms crossed in an X, puffed cheeks, pack tilting | full body | B | |
+| 04 | Thank you | thanks | small polite bow, offers a small potion as a gift | full body | B | |
+| 05 | Sorry | sorry | KNEELING, paws together, ears down, broken bottle beside | full body | B | NEW (was standing) |
+| 06 | Love | love / like | hugs a heart-shaped red potion bottle, bubble hearts | upper body | B | |
+| 07 | LOL | funny | rolling on the ground laughing, pack tipped over | full body | B | |
+| 08 | Surprised | wow | FACE CLOSE-UP: wide eyes, one ear up, tail puffed at the edge | close-up face | B | NEW (was full body, too like 09) |
+| 09 | Oops! | clumsy mistake | trips forward, bottles and scrolls fly everywhere | full body, dynamic | C | |
+| 10 | Dropped it | dropped something | close crop: only both paws reaching for a falling bottle, ears flat | close crop (paws) | C | |
+| 11 | Heavy | so heavy / tired | bent low under the huge pack, tongue out | full body | C | |
+| 12 | Stuck in the pack | lost / hiding | only legs and tail stick out of the giant pack | partial (no face) | C | |
+| 13 | Sit and rummage | looking for something | SITTING on the floor, one paw digging into the pack | full body, seated | M | NEW (replaces Welcome: too like Hello) |
+| 14 | Special offer | deal / bargain | holds up one gold coin, star-shaped sparkling eyes | upper body | M | |
+| 15 | Point at you | you! / your turn | full body, one paw pointing at the viewer, a wink | full body | M | NEW (replaces Counting coins: too like Offer) |
+| 16 | Jump for joy | yay / great news | jumping high in the air, both paws up, coins sparkling | full body, airborne | M | NEW (replaces Sold out: too like Fighting) |
+| 17 | Chef cooking | yummy / hungry | wears the CHEF HAT (proposal H1), stirs a bubbling cauldron, tastes a spoon | full body | P | NEW (replaces Brewing; uses hat H1, pending approval) |
+| 18 | Boom! | experiment failed | soot-black face and frizzy fur, small smoke puff, still smiling | upper body | P | |
+| 19 | Reading | thinking / studying | stands reading a rolled scroll, one ear turned | full body | P | NEW (replaces Taste test: too close to Love) |
+| 20 | Good night | sleep well | asleep leaning on the backpack, Zzz | full body, lying | B | |
+| 21 | Look back | bye / see you | BACK VIEW: the pack is seen from behind, looks over the shoulder | full body, back | B | NEW (replaces Thinking: no back view before) |
+| 22 | Fight! | cheer up / go go | feet apart, one fist raised, small sparkles | full body | B | NEW (replaces Fighting! as a standing fist pose) |
+| 23 | Shy | blushing | peeks from behind a big potion bottle, half the face | partial (peek) | B | |
+| 24 | Walk away | see you later | side profile, pulls a small crate on a rope, walking | full body, side | B | NEW (replaces Bye bye: too like Hello) |
 
-Open points the user should decide (nothing is generated until they answer):
-- Replace or drop any idea; 12 and 23 are the partial-view ones, 10 and 19 are the close-ups.
-- Text and tears are allowed (user, 2026-12-03) but default to none; proposals are below.
-- Facing: earlier rule is "face the viewer"; 24 Bye is drawn walking away but looking back at the viewer.
+## Check (v2)
+- Pose types used once each: wave (01), paw circle (02), arms crossed (03), bow (04), kneeling (05), hug (06), roll on ground (07), face close-up (08), trip (09), close crop of paws (10), bent under weight (11), legs only (12), sitting (13), holding a coin (14), pointing (15), jump in the air (16), cooking with hat (17), soot face (18), reading (19), sleeping (20), back view (21), fist raised (22), peek (23), walking side (24).
+- Framing: full body about 16 ticks, upper body 3, close-up or partial 5. Enough variety, but most are full body.
+- Hats: only 17 uses a hat (H1, chef). Hat H2 (bunny ears) is NOT in the list; add it only if the user asks.
+- Tears: none in the default list. Proposed for 05 Sorry (1–2 small tears) and 07 LOL (tears of laughter). Not added until the user says yes.
+- Text: none.
 
-## Proposals for the user (nothing added to the list yet)
-
-**Hat stickers** (Nw normally has no hat, but the pack is full of job hats). Candidates that could replace weaker ideas, or be added if you move to a bigger set:
-- H1 Chef hat: tasting a spoon of soup, happy (meaning: yummy / cooking / hungry)
-- H2 Bunny-ear hat: head tilted, paws together, big eyes (meaning: please / cute / pretty please)
-- H3 Nurse cap: holding a potion bottle with a small cross, caring (meaning: get well soon / take care)
-- H4 Construction helmet: carrying a plank, determined (meaning: working on it / busy)
-- H5 Farmer straw hat: carrying a basket of herbs (meaning: relaxing / harvest day)
-
-**Tears** (small and controlled, only where they help):
-- 05 Sorry: one or two small tears, ears down
-- 07 LOL: a tear of laughter at each eye corner
-- a possible extra "Crying" sticker if a sad one is wanted: a few streams of tears, bottles falling around
-
-**Text** (drawn by ChatGPT, short English words, only if you want them): none needed for the current list; possible later for a shop-sign style sticker.
-
-Tell me which proposals to take, which of the 24 they replace, and I will update this table and then write the prompts.
+## Still to decide with the user
+- Approve the v2 list, or change any row.
+- Approve the chef hat H1 for 17.
+- Approve tears for 05 and/or 07 (default: no).
+- Pronouns: still unknown. Default: "Nw" only.
