@@ -27,7 +27,11 @@ def key(path):
     ea=np.maximum(ea,0.05)[:,None]
     c=(a[edge]-(1-ea)*m)/ea
     out[edge,:3]=np.clip(c,0,255)
-    return Image.fromarray(out.astype(np.uint8),'RGBA')
+    res=Image.fromarray(out.astype(np.uint8),'RGBA')
+    b=np.asarray(res).copy();o=b[...,3]==255
+    ix=ndi.distance_transform_edt(~o,return_distances=False,return_indices=True)
+    sm=(b[...,3]>0)&(b[...,3]<255);b[sm,:3]=b[ix[0],ix[1],:3][sm]
+    return Image.fromarray(b,'RGBA')
 def fit(im,w,h,margin=10):
     bb=im.getbbox();im=im.crop(bb)
     s=min((w-2*margin)/im.width,(h-2*margin)/im.height)
